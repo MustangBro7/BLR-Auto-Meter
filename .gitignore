@@ -28,15 +28,22 @@ yarn-error.*
 
 # macOS
 .DS_Store
+._*
 *.pem
 
 # local env files
+.env
+.env.*
+!.env.example
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
 app-example
+
+# temporary pasted/generated source images
+t3-chat-generated-image-*
 
 # generated native folders
 /ios

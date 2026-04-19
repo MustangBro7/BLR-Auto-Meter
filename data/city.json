@@ -1,0 +1,19 @@
+{
+  "name": "Bengaluru",
+  "boundaryName": "100 km Bengaluru service radius",
+  "center": {
+    "longitude": 77.5946,
+    "latitude": 12.9716
+  },
+  "serviceRadiusKm": 100,
+  "bbox": [76.671727, 12.07228, 78.517473, 13.87092],
+  "country": "in",
+  "routingProfile": "mapbox/driving-traffic",
+  "fallbackRoutingProfile": "mapbox/driving",
+  "directionsOptions": {
+    "geometries": "geojson",
+    "overview": "full",
+    "alternatives": false,
+    "exclude": "toll"
+  }
+}
